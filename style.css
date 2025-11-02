@@ -1,0 +1,232 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: 100%;
+    background-color:rgb(224, 216, 216);
+    background-image: -o-linear-gradient(img);
+    flex-direction: column;
+}
+.Header{
+    display: flex;
+    justify-content: space-between;
+    padding: right 20px;
+    align-items: center;
+    background-color:rgb(190, 148, 92);
+    padding-left: 30px;
+}
+.logo{
+    width: 30%;
+}
+.logo img{
+    width: 50%;
+}
+nav{
+    flex: 1;
+    text-align: center;
+}
+nav a{
+    color: darkblue;
+    font-size: 40px;
+    font: weight 17%;
+    text-decoration:none;
+    margin-right: 40px;
+}
+
+/* after the nav bar */
+.row{
+    display: flex;
+    justify-content: space-between;
+    align-items: left;
+    margin-top: 40px;
+    flex-direction: row;
+}
+ .col-2{
+flex-basis: 50%;
+
+
+ }
+ .col-2 img{
+    width: 100%;
+    border-radius: 60pt;
+    height: fit-content;
+
+
+ }
+
+.col-1 h1{
+font-size: 45px;
+font-weight: 2000px;
+color:rgb(49, 22, 2);
+ 
+}
+.col-1 p{
+    color:rgb(49, 22, 2);
+    font-size: 25px;
+    font-weight: 1000px ;
+    align-content: center;
+}
+.col-1 h3{
+    font-size: 35pt;
+    color:rgb(190, 10, 10);
+
+}
+.col-1 li{
+    font-size: 30px;
+    color:rgb(190, 10, 10);
+}
+.row{
+        display: flex;
+        justify-content: space-between;
+        align-items: normal;
+        margin-top: 40px;
+}
+
+.about{
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color:grey;
+    
+
+
+}
+.about .logo{
+    display: flex;
+    align-items: center;
+}
+.about .logo img{
+    width: 50%;
+    height:40% ;
+    margin-right: 10px;
+    padding: 5px;
+
+}
+.content{
+    position: relative;
+    justify-content: center;
+    
+    
+}
+.content h1{
+    position: relative;
+    top: 5px;
+    left:20px;
+    font-size: 24px;
+    justify-content: space-around;
+}
+.content p{
+font-size: 18px;
+}
+.features{
+    justify-content: center;
+
+}
+.features article{
+    margin: 20px;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 20px;
+    font-size: large;
+    position: centre;
+    background-color:burlywood;
+}
+.features h3{
+    font: size 100%;;
+    color: rgb(101, 99, 99);
+    font-weight: bold;
+}
+.video{
+flex-basis: 80%;
+ }
+ .video{
+    width: 100%;
+    border-radius: 60pt;
+    height: fit-content;
+    align-content: right;
+
+}
+.video p{
+    font-size: 80%;
+    font-style: italic;
+    font-display: block;
+    text-emphasis: 45%;
+}
+
+.Top-header{
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color:grey;
+}
+.Top-header .logo{
+    display: flex;
+    align-items: center;
+}
+.Top-header .logo img{
+    width: 50%;
+    height:40% ;
+    margin-right: 10px;
+    padding: 5px;
+
+}
+.Location-section{
+    align-items: centre;
+    color: brown;
+    border-radius: 70%;
+    padding-left: 20px;
+    text-align: center;
+}
+.Location-section h2{
+    font-size: 30px;
+}
+.Location-section h3{
+    font-size: 25px;
+}
+.Location-section p{
+    font-size: 30px;
+    font-weight: 2000px;
+    color:darkblue;
+}
+.Location-section img{
+   height: 10%;
+   width: 10%;
+   border-radius: 60px;
+}
+
+.Location-section article{
+     margin: 20px;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 20px;
+    font-size: large;
+    position: centre;
+    background-color:burlywood;
+}
+.web{
+    height: 50%;
+    width: 5000px;
+    border-radius: 10px;
+    padding-left: 15%;
+}
+.form{
+    margin: 20px;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 20px;
+    font-size: large;
+    position: left;
+    background-color:grey;
+    justify-content:space-between;
+}
+.form h1{
+    color: brown;
+    font-weight: 500px;
+}
+.footer{
+   color: brown;  
+   font-size: 40px;
+   font-weight: 400;
+
+}
